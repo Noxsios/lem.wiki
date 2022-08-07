@@ -6,3 +6,5 @@
 - Create `repo helm-docs`?
 - Create `repo bump`?
 
+
+`here = path.abspath(path.dirname(__file__))`
