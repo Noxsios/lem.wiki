@@ -12,3 +12,6 @@
 https://stackoverflow.com/questions/25204262/passing-script-as-user-data-into-aws-ec2-spot-instance
 
 https://github.com/pahaz/sshtunnel
+
+https://docs.aws.amazon.com/code-samples/latest/catalog/python-ec2-test-test_ec2_setup.py.html
+
